@@ -185,7 +185,7 @@ const ReactionTapperSandbox: FC = () => {
           onClick={() => setScreen("playing")}
           className="bg-white text-green-600 px-16 py-6 rounded-full text-3xl font-black shadow-2xl hover:scale-105 transition-transform animate-pulse"
         >
-          LET'S GO! 🎮
+        GO! 🎮
         </button>
       </div>
     );
